@@ -7,7 +7,7 @@
 <li><a href="https://github.com/yugd1211/game-client-code-curation">코드 읽기 안내 저장소</a></li>
 <li><a href="mailto:yugd1211@gmail.com">yugd1211@gmail.com</a></li>
 </ul></header>
-<p>약 70만 MAU 라이브 게임 CatJump에서 10인 실시간 레이스를 구현해 출시했습니다. 방장(호스트)이 경기 중에 나가면 새 방장이 같은 단계에서 경기를 잇게 했고, 출시 후에는 카운트다운 불일치, 룸 진입 크래시, 로비 복귀 오류를 고쳤습니다. 지금은 출시 준비 중인 주간 리그 랭킹전의 클라이언트와 서버를 AI 코딩 에이전트로 구현하고 있습니다.</p>
+<p>약 70만 MAU 라이브 게임 CatJump에서 10인 실시간 레이스를 구현해 출시했습니다. 방장(호스트)이 경기 중에 나가면 새 방장이 같은 단계에서 경기를 잇게 했고, 출시 후에는 카운트다운 불일치, 룸 진입 크래시, 로비 복귀 오류를 고쳤습니다. 최근에는 주간 리그 랭킹전의 클라이언트와 서버(Firebase Functions⁠·⁠TypeScript)를 구현했습니다.</p>
 <p>근무 가능 지역: 서울⁠·⁠경기⁠·⁠부산 (수도권 이주 가능)</p>
 <h2 class="sec" id="경력">경력</h2>
 <section class="entry"><div class="entry-main"><h3 id="씨플레이-·-unity-클라이언트-개발-개발팀-사원">씨플레이 · Unity 클라이언트 개발 (개발팀 사원)</h3><p class="entry-meta"><span class="entry-date">2025.07 ~ <span class="current">재직 중</span> (1년 5개월)</span><span class="entry-description"></span></p>
@@ -15,17 +15,17 @@
 <ul>
 <li class="pd"><strong>10인 실시간 PvP</strong><span> 경기 흐름 설계부터 출시 후 수정까지 맡았습니다. 카운트다운 신호에 순번을 붙여 늦게 온 신호를 버리고, 나간 참가자의 자리는 봇이 이어 달리게 했습니다.</span></li>
 <li class="pd"><strong>공용 대사 시스템</strong><span> 이벤트마다 코드로 따로 만들던 캐릭터 대사를 처리하는 공용 시스템을 설계⁠·⁠구현했고, 이후 다른 개발자의 이벤트도 이 시스템을 썼습니다.</span></li>
-<li class="pd"><strong>기간 한정 이벤트</strong><span> 이벤트 10종 이상을 개발하거나 수정했습니다. 2026년 10월 출시한 왁뿌볼 미니게임은 대부분 제가 만들었고, 할로윈 사격 미니게임은 혼자 맡아 AI 코딩 에이전트로 구현했습니다.</span></li>
+<li class="pd"><strong>기간 한정 이벤트</strong><span> 이벤트 10종 이상을 개발하거나 수정했습니다. 2026년 10월 출시한 왁뿌볼 미니게임은 대부분 제가 만들었고, 할로윈 사격 미니게임은 혼자 맡아 구현했습니다.</span></li>
 <li class="pd"><strong>보상 상자</strong><span> 모두 수집한 등급과 상자 대상이 아닌 스킨은 추첨 전에 제외했습니다. 중복 당첨은 재화로 바꾸고, 지급⁠·⁠저장을 마친 결과만 팝업에 표시했습니다.</span></li>
 <li class="pd"><strong>초기화 순서 버그</strong><span> 끝난 이벤트를 빌드에서 빼자 메인 화면의 이벤트 아이콘이 사라졌습니다. 이벤트 목록을 끝까지 돈 경우에 아이콘을 다시 켜지 않던 부팅 코드를 찾아 고쳤습니다.</span></li>
 <li class="pd"><strong>광고⁠·⁠제휴 보상</strong><span> AdMob이 실패하면 AppLovin MAX로 넘기는 광고 요청 순서를 구현했다가 착수 8일 만에 되돌렸습니다. 쿠팡 파트너스 보상은 구현 약 8주 뒤 운영에서 내리기로 해 제거했습니다.</span></li>
-<li class="pd"><strong>주간 리그 랭킹전(출시 준비 중)</strong><span> 한 판의 기록을 제출해 주 단위로 순위를 겨루는 모드의 클라이언트와 Firebase 서버를 AI 코딩 에이전트로 구현하고 있습니다. 클라이언트는 내부 Android 빌드까지 만들었고, 서버는 배포 전이라 로컬 에뮬레이터에서 검증하고 있습니다.</span></li>
+<li class="pd"><strong>주간 리그 랭킹전</strong><span> 한 판의 기록을 제출해 주 단위로 순위를 겨루는 모드의 Unity 클라이언트와 서버(Firebase Functions⁠·⁠TypeScript, Firestore)를 구현했습니다. 순위 집계와 주간 정산은 서버에서 처리하고, 같은 요청이 다시 와도 한 번만 처리합니다.</span></li>
 <li class="pd"><strong>AI 도구</strong><span> 랭킹전, 광고 요청 순서, 사격 미니게임은 AI 코딩 에이전트(Claude Code⁠·⁠Codex)로 구현했습니다. 랭킹전 서버의 제출⁠·⁠정산⁠·⁠지급 코드는 직접 읽었고 단위⁠·⁠에뮬레이터 테스트로 확인했습니다.</span></li>
 </ul>
 </div></section><h2 class="sec" id="기술">기술</h2>
 <ul>
 <li class="pd"><strong>주 사용</strong><span> Unity 2022.3 · C# · UGUI · Photon PUN2 · AdMob · Firebase Remote Config⁠·⁠Crashlytics</span></li>
-<li class="pd"><strong>출시 전⁠·⁠단기 사용</strong><span> Cloud Functions · Firestore · TypeScript(랭킹전 서버, 배포 전) · AppLovin MAX(되돌림)</span></li>
+<li class="pd"><strong>최근⁠·⁠단기 사용</strong><span> Firebase Functions(TypeScript) · Firestore(랭킹전 서버) · AppLovin MAX(되돌림)</span></li>
 <li class="pd"><strong>Firebase</strong><span> CatJump에서는 Remote Config로 광고 설정을 읽고 Crashlytics에 세이브 로드 실패 단계를 기록했습니다. Jumac에서는 Realtime Database로 로비와 아이템 저장을 구현했습니다.</span></li>
 <li class="pd"><strong>C · C++ · Git</strong><span> IRC 서버의 kqueue 이벤트 루프와 명령 분기, 콘솔 미로 게임의 1인칭 화면과 BFS 경로 검사를 구현했습니다. 팀 프로젝트에서는 팀원이 만든 기능과 씬을 병합했습니다.</span></li>
 </ul>
