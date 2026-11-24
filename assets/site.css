@@ -422,3 +422,30 @@ pre code { overflow-wrap: normal; }
 /* A console appendix reads better as named cases than a cropped strip thumbnail. */
 .row.row-no-thumb { grid-template-columns: minmax(0, 1fr); }
 .row.row-no-thumb .row-main, .row.row-no-thumb .row-side { grid-column: 1 / -1; }
+
+.case-previews { display: grid; gap: var(--s4); }
+.case-preview { padding: var(--s3) 0; border-top: 3px solid var(--accent); }
+.case-preview h3 { font-size: 1.15rem; }
+.case-preview h3 a, .case-links a, .contact-links a { display: inline-flex; align-items: center; min-height: 44px; }
+.case-preview p { color: var(--ink-2); max-width: 38em; }
+.case-links { padding-inline-start: 1.1em; margin-top: var(--s2); }
+.contact-links { display: flex; flex-wrap: wrap; gap: 0 var(--s4); }
+@media screen {
+  .hero { align-items: center; padding-block: clamp(2rem, 5vw, 4.5rem); }
+  .hero .name { margin-block: .25em; font-size: clamp(3rem, 6vw, 5.25rem); }
+  .hero .role { margin: 0; }
+  .hero .statement { max-width: 24em; }
+  .hero .cover-media { margin: 0; }
+  .cover-media img { width: 100%; }
+  .hero .facts { grid-column: 1 / -1; }
+  .board > .sec, .work > .sec, .contact > .sec { font-size: clamp(1.5rem, 3vw, 2rem); }
+  .case h2, .overview h1, .case-preview h3 { text-wrap: balance; }
+  .ov-grid .is-hero { margin: 0; }
+  .resume .hd { border-inline-start: 4px solid var(--accent); }
+}
+@media screen and (min-width: 760px) {
+  .hero { grid-template-columns: 1fr 1fr; }
+  .hero .facts { display: flex; flex-wrap: wrap; gap: 0 var(--s5); border-block: 1px solid var(--line); }
+  .hero .facts div { display: flex; flex-wrap: wrap; border: 0; }
+  .case-previews { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
