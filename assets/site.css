@@ -1,5 +1,5 @@
 /* yugd1211.github.io — v3 "Case File" (F-E2, 2026-11-13)
-   C 골격(사례 보드·판정표·시트) + B의 이름 위계와 Galmuri 짧은 라벨. 라이트·다크 두 테마(F-DARK, 2026-11-17), 포인트 컬러는 코발트 하나.
+   C 골격(사례 보드·판정표·시트) + B의 이름 위계와 Galmuri 짧은 라벨. 라이트·다크 두 테마(F-DARK, 2026-11-17). 라이트의 포인트 컬러는 코발트 하나, 다크는 무채색(Orca 앱 다크 팔레트, 2026-11-25).
    대담한 요소는 한 곳: 판정표 결과 행(코발트 면). 라운드는 위계별 16 > 8 > 4, 그림자 없음.
    같은 토큰을 build/src/tokens.css(PDF)도 쓴다. */
 @font-face { font-family: Pretendard; font-weight: 400; font-display: swap; src: url(fonts/Pretendard-400.woff2) format('woff2'); }
@@ -40,31 +40,31 @@
    두 블록이 같은지와 대비는 src/contrast.mjs 가 검사한다. 대비 실측값: reviews/FDARK_log.md */
 @media screen {
   :root[data-theme="dark"] {
-    --bg: #0B1220; --sheet: #131C2E;
-    --ink: #E6ECF5; --ink-2: #B4C0D3; --ink-3: #93A2B8;
-    --line: #27344B; --line-strong: #6F809B;
-    --accent: #8FB0FF; --accent-soft: #1A2B55; --accent-hover: #A9C2FF;
-    --on-accent: #0B1220; --on-ink: #0B1220;
-    --well: #1B2740; --picked: #18233D;
-    --code-bg: #0E1626; --code-ink: #E6ECF5;
-    --media-bg: #05090F; --media-edge: #27344B;
-    --hint-bg: rgba(11, 18, 32, .88);
-    --rule: #6F809B;
+    --bg: #0A0A0A; --sheet: #171717;
+    --ink: #F0F0F0; --ink-2: #C8C8C8; --ink-3: #ACACAC;
+    --line: #2A2A2A; --line-strong: #737373;
+    --accent: #E5E5E5; --accent-soft: #262626; --accent-hover: #FFFFFF;
+    --on-accent: #171717; --on-ink: #171717;
+    --well: #262626; --picked: #1F1F1F;
+    --code-bg: #0A0A0A; --code-ink: #F0F0F0;
+    --media-bg: #000000; --media-edge: #2A2A2A;
+    --hint-bg: rgba(10, 10, 10, .88);
+    --rule: #737373;
     color-scheme: dark;
   }
 }
 @media screen and (prefers-color-scheme: dark) {
   :root:not([data-theme]) {
-    --bg: #0B1220; --sheet: #131C2E;
-    --ink: #E6ECF5; --ink-2: #B4C0D3; --ink-3: #93A2B8;
-    --line: #27344B; --line-strong: #6F809B;
-    --accent: #8FB0FF; --accent-soft: #1A2B55; --accent-hover: #A9C2FF;
-    --on-accent: #0B1220; --on-ink: #0B1220;
-    --well: #1B2740; --picked: #18233D;
-    --code-bg: #0E1626; --code-ink: #E6ECF5;
-    --media-bg: #05090F; --media-edge: #27344B;
-    --hint-bg: rgba(11, 18, 32, .88);
-    --rule: #6F809B;
+    --bg: #0A0A0A; --sheet: #171717;
+    --ink: #F0F0F0; --ink-2: #C8C8C8; --ink-3: #ACACAC;
+    --line: #2A2A2A; --line-strong: #737373;
+    --accent: #E5E5E5; --accent-soft: #262626; --accent-hover: #FFFFFF;
+    --on-accent: #171717; --on-ink: #171717;
+    --well: #262626; --picked: #1F1F1F;
+    --code-bg: #0A0A0A; --code-ink: #F0F0F0;
+    --media-bg: #000000; --media-edge: #2A2A2A;
+    --hint-bg: rgba(10, 10, 10, .88);
+    --rule: #737373;
     color-scheme: dark;
   }
 }
