@@ -1,0 +1,159 @@
+:root{--cat:url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2010%208'%20shape-rendering%3D'crispEdges'%3E%3Crect%20x%3D'0'%20y%3D'0'%20width%3D'1'%20height%3D'1'%2F%3E%3Crect%20x%3D'9'%20y%3D'0'%20width%3D'1'%20height%3D'1'%2F%3E%3Crect%20x%3D'0'%20y%3D'1'%20width%3D'1'%20height%3D'1'%2F%3E%3Crect%20x%3D'1'%20y%3D'1'%20width%3D'1'%20height%3D'1'%2F%3E%3Crect%20x%3D'8'%20y%3D'1'%20width%3D'1'%20height%3D'1'%2F%3E%3Crect%20x%3D'9'%20y%3D'1'%20width%3D'1'%20height%3D'1'%2F%3E%3Crect%20x%3D'0'%20y%3D'2'%20width%3D'1'%20height%3D'1'%2F%3E%3Crect%20x%3D'1'%20y%3D'2'%20width%3D'1'%20height%3D'1'%2F%3E%3Crect%20x%3D'2'%20y%3D'2'%20width%3D'1'%20height%3D'1'%2F%3E%3Crect%20x%3D'3'%20y%3D'2'%20width%3D'1'%20height%3D'1'%2F%3E%3Crect%20x%3D'4'%20y%3D'2'%20width%3D'1'%20height%3D'1'%2F%3E%3Crect%20x%3D'5'%20y%3D'2'%20width%3D'1'%20height%3D'1'%2F%3E%3Crect%20x%3D'6'%20y%3D'2'%20width%3D'1'%20height%3D'1'%2F%3E%3Crect%20x%3D'7'%20y%3D'2'%20width%3D'1'%20height%3D'1'%2F%3E%3Crect%20x%3D'8'%20y%3D'2'%20width%3D'1'%20height%3D'1'%2F%3E%3Crect%20x%3D'9'%20y%3D'2'%20width%3D'1'%20height%3D'1'%2F%3E%3Crect%20x%3D'0'%20y%3D'3'%20width%3D'1'%20height%3D'1'%2F%3E%3Crect%20x%3D'1'%20y%3D'3'%20width%3D'1'%20height%3D'1'%2F%3E%3Crect%20x%3D'2'%20y%3D'3'%20width%3D'1'%20height%3D'1'%2F%3E%3Crect%20x%3D'3'%20y%3D'3'%20width%3D'1'%20height%3D'1'%2F%3E%3Crect%20x%3D'4'%20y%3D'3'%20width%3D'1'%20height%3D'1'%2F%3E%3Crect%20x%3D'5'%20y%3D'3'%20width%3D'1'%20height%3D'1'%2F%3E%3Crect%20x%3D'6'%20y%3D'3'%20width%3D'1'%20height%3D'1'%2F%3E%3Crect%20x%3D'7'%20y%3D'3'%20width%3D'1'%20height%3D'1'%2F%3E%3Crect%20x%3D'8'%20y%3D'3'%20width%3D'1'%20height%3D'1'%2F%3E%3Crect%20x%3D'9'%20y%3D'3'%20width%3D'1'%20height%3D'1'%2F%3E%3Crect%20x%3D'0'%20y%3D'4'%20width%3D'1'%20height%3D'1'%2F%3E%3Crect%20x%3D'1'%20y%3D'4'%20width%3D'1'%20height%3D'1'%2F%3E%3Crect%20x%3D'3'%20y%3D'4'%20width%3D'1'%20height%3D'1'%2F%3E%3Crect%20x%3D'4'%20y%3D'4'%20width%3D'1'%20height%3D'1'%2F%3E%3Crect%20x%3D'5'%20y%3D'4'%20width%3D'1'%20height%3D'1'%2F%3E%3Crect%20x%3D'6'%20y%3D'4'%20width%3D'1'%20height%3D'1'%2F%3E%3Crect%20x%3D'8'%20y%3D'4'%20width%3D'1'%20height%3D'1'%2F%3E%3Crect%20x%3D'9'%20y%3D'4'%20width%3D'1'%20height%3D'1'%2F%3E%3Crect%20x%3D'0'%20y%3D'5'%20width%3D'1'%20height%3D'1'%2F%3E%3Crect%20x%3D'1'%20y%3D'5'%20width%3D'1'%20height%3D'1'%2F%3E%3Crect%20x%3D'2'%20y%3D'5'%20width%3D'1'%20height%3D'1'%2F%3E%3Crect%20x%3D'3'%20y%3D'5'%20width%3D'1'%20height%3D'1'%2F%3E%3Crect%20x%3D'4'%20y%3D'5'%20width%3D'1'%20height%3D'1'%2F%3E%3Crect%20x%3D'5'%20y%3D'5'%20width%3D'1'%20height%3D'1'%2F%3E%3Crect%20x%3D'6'%20y%3D'5'%20width%3D'1'%20height%3D'1'%2F%3E%3Crect%20x%3D'7'%20y%3D'5'%20width%3D'1'%20height%3D'1'%2F%3E%3Crect%20x%3D'8'%20y%3D'5'%20width%3D'1'%20height%3D'1'%2F%3E%3Crect%20x%3D'9'%20y%3D'5'%20width%3D'1'%20height%3D'1'%2F%3E%3Crect%20x%3D'0'%20y%3D'6'%20width%3D'1'%20height%3D'1'%2F%3E%3Crect%20x%3D'1'%20y%3D'6'%20width%3D'1'%20height%3D'1'%2F%3E%3Crect%20x%3D'2'%20y%3D'6'%20width%3D'1'%20height%3D'1'%2F%3E%3Crect%20x%3D'3'%20y%3D'6'%20width%3D'1'%20height%3D'1'%2F%3E%3Crect%20x%3D'6'%20y%3D'6'%20width%3D'1'%20height%3D'1'%2F%3E%3Crect%20x%3D'7'%20y%3D'6'%20width%3D'1'%20height%3D'1'%2F%3E%3Crect%20x%3D'8'%20y%3D'6'%20width%3D'1'%20height%3D'1'%2F%3E%3Crect%20x%3D'9'%20y%3D'6'%20width%3D'1'%20height%3D'1'%2F%3E%3Crect%20x%3D'1'%20y%3D'7'%20width%3D'1'%20height%3D'1'%2F%3E%3Crect%20x%3D'2'%20y%3D'7'%20width%3D'1'%20height%3D'1'%2F%3E%3Crect%20x%3D'3'%20y%3D'7'%20width%3D'1'%20height%3D'1'%2F%3E%3Crect%20x%3D'4'%20y%3D'7'%20width%3D'1'%20height%3D'1'%2F%3E%3Crect%20x%3D'5'%20y%3D'7'%20width%3D'1'%20height%3D'1'%2F%3E%3Crect%20x%3D'6'%20y%3D'7'%20width%3D'1'%20height%3D'1'%2F%3E%3Crect%20x%3D'7'%20y%3D'7'%20width%3D'1'%20height%3D'1'%2F%3E%3Crect%20x%3D'8'%20y%3D'7'%20width%3D'1'%20height%3D'1'%2F%3E%3C%2Fsvg%3E")}
+/* 픽셀 게임 시안 (목업 전용, 2026-11-25). site.css 뒤에 얹는 덮어쓰기다. 배포본에는 들어가지 않는다.
+   web/mockup-pixel.mjs 가 dist 를 mockup-pixel/ 로 복사하고 이 파일을 연결한다.
+   원칙: 모서리 0, 계단형 픽셀 테두리(box-shadow 4방향), 번지지 않는 그림자, 제목·라벨은 Galmuri, 본문은 Pretendard.
+   글자는 순백 대신 크림, 포인트는 코인 옐로(다크)·벽돌색(라이트) 하나. */
+:root {
+  --bg: #EFE6CF;
+  --sheet: #FBF5E4;
+  --ink: #2A2522;
+  --ink-2: #544A42;
+  --ink-3: #645A50;
+  --line: #D6CAAE;
+  --line-strong: #7A6F60;
+  --accent: #A8330F;
+  --accent-soft: #F6DFC2;
+  --accent-hover: #8A2A0C;
+  --on-accent: #FFF9E8;
+  --on-ink: #FBF5E4;
+  --well: #EFE6CF;
+  --picked: #F7EDD3;
+  --code-bg: #F3EBD6; --code-ink: #2A2522;
+  --media-bg: #2A2522;
+  --media-edge: transparent;
+  --hint-bg: rgba(251, 245, 228, .92);
+  --rule: #2A2522;
+  --edge: #2A2522;       /* 픽셀 테두리 */
+  --shade: #C9BC9C;      /* 딱딱한 그림자 */
+  --btn-shade: #6E1F08;  /* 주 버튼 아랫면 */
+  --r-sheet: 0px; --r-media: 0px; --r-tag: 0px;
+  --px: 3px;
+}
+@media screen {
+  :root[data-theme="dark"] {
+    --bg: #0E0E0C; --sheet: #181816;
+    --ink: #E4DCC6; --ink-2: #C2BAA4; --ink-3: #A39C88;
+    --line: #33312B; --line-strong: #7D7767;
+    --accent: #F5C542; --accent-soft: #2D2714; --accent-hover: #FFD966;
+    --on-accent: #1A1608; --on-ink: #181816;
+    --well: #24231F; --picked: #201E18;
+    --code-bg: #0E0E0C; --code-ink: #E4DCC6;
+    --media-bg: #000000; --media-edge: #33312B;
+    --hint-bg: rgba(14, 14, 12, .88);
+    --rule: #7D7767;
+    --edge: #4A473D; --shade: #000000; --btn-shade: #9C7A1C;
+    color-scheme: dark;
+  }
+}
+@media screen and (prefers-color-scheme: dark) {
+  :root:not([data-theme]) {
+    --bg: #0E0E0C; --sheet: #181816;
+    --ink: #E4DCC6; --ink-2: #C2BAA4; --ink-3: #A39C88;
+    --line: #33312B; --line-strong: #7D7767;
+    --accent: #F5C542; --accent-soft: #2D2714; --accent-hover: #FFD966;
+    --on-accent: #1A1608; --on-ink: #181816;
+    --well: #24231F; --picked: #201E18;
+    --code-bg: #0E0E0C; --code-ink: #E4DCC6;
+    --media-bg: #000000; --media-edge: #33312B;
+    --hint-bg: rgba(14, 14, 12, .88);
+    --rule: #7D7767;
+    --edge: #4A473D; --shade: #000000; --btn-shade: #9C7A1C;
+    color-scheme: dark;
+  }
+}
+
+@media screen {
+  /* 계단형 테두리: 네 방향 그림자라 모서리 한 칸이 빈다. 마지막 값이 아래로 떨어지는 딱딱한 그림자 */
+  .card, .rows, .sheet, .resume .hd {
+    border: 0; border-radius: 0;
+    box-shadow: 0 calc(-1 * var(--px)) 0 0 var(--edge), 0 var(--px) 0 0 var(--edge), calc(-1 * var(--px)) 0 0 0 var(--edge), var(--px) 0 0 0 var(--edge), 0 calc(var(--px) * 3) 0 0 var(--shade);
+  }
+  .sheet { margin-bottom: var(--s4); }
+  .cards { gap: var(--s4); }
+  @media (max-width: 1023px) { .toc { border: 0; border-radius: 0; box-shadow: 0 calc(-1 * var(--px)) 0 0 var(--edge), 0 var(--px) 0 0 var(--edge), calc(-1 * var(--px)) 0 0 0 var(--edge), var(--px) 0 0 0 var(--edge); } }
+
+  /* 글꼴: 제목·메뉴·버튼·라벨은 픽셀 글꼴. 긴 본문은 읽기 편하게 Pretendard 그대로 */
+  .brand, .top nav a, .name, .sec, .card h3, .case h2, .overview h1, .case-preview h3, .row h3, .row-case h4, .sub,
+  .btn, .theme-btn, .loop-btn, .next a, .more, .figure-full, .facts dt, .kv dt, .cmp thead th, .resume h3, .toc summary, .contact .email {
+    font-family: var(--label); font-weight: 700; letter-spacing: 0; -webkit-font-smoothing: none; font-smooth: never;
+  }
+  .hero .name { font-size: clamp(3.4375rem, 7vw, 5.5rem); line-height: 1.1; letter-spacing: 0; text-shadow: 4px 4px 0 var(--shade); }
+  .overview h1 { font-size: clamp(2.0625rem, 4vw, 2.75rem); line-height: 1.2; letter-spacing: 0; }
+  .case h2 { font-size: clamp(1.25rem, 2.2vw, 1.375rem); line-height: 1.5; }
+  .card h3, .card-lead h3 { font-size: 1.125rem; line-height: 1.55; }
+  .statement { font-weight: 600; }
+  .role { font-size: 16px; }
+
+  /* 머리띠: HUD 막대 + 체크 무늬 바닥 */
+  .top { border-bottom: var(--px) solid var(--edge); position: relative; }
+  .top::after, .foot::before { content: ""; display: block; height: 8px; background: repeating-conic-gradient(var(--edge) 0 25%, transparent 0 50%) 0 0 / 8px 8px; }
+  .top::after { position: absolute; left: 0; right: 0; top: calc(100% + var(--px)); opacity: .55; }
+  .foot { border-top: var(--px) solid var(--edge); }
+  .foot::before { opacity: .55; }
+  /* 고양이 얼굴 10x8 픽셀. 색은 포인트 컬러를 따른다 */
+  .brand::before {
+    content: ""; width: 30px; height: 24px; margin-right: 10px; background: var(--accent);
+    -webkit-mask: var(--cat) center / contain no-repeat; mask: var(--cat) center / contain no-repeat;
+  }
+  .top nav a { font-size: .875rem; padding: 0 12px; }
+  @media (max-width: 479px) { .top nav { flex-wrap: nowrap; } .top nav a { font-size: .75rem; padding: 0 6px; white-space: nowrap; } .brand::before { width: 20px; height: 16px; margin-right: 6px; } .brand { font-size: .9375rem; } .top-end { gap: var(--s1); } }
+  .top nav a:hover { color: var(--accent); box-shadow: inset 0 calc(-1 * var(--px)) 0 0 var(--accent); }
+
+  /* 버튼: 눌리는 블록 */
+  .btn, .theme-btn, .loop-btn, .next a {
+    border: 0; border-radius: 0; background: var(--sheet); color: var(--ink);
+    box-shadow: 0 calc(-1 * var(--px)) 0 0 var(--edge), 0 var(--px) 0 0 var(--edge), calc(-1 * var(--px)) 0 0 0 var(--edge), var(--px) 0 0 0 var(--edge), inset 0 calc(-1 * var(--px)) 0 0 var(--line);
+  }
+  .actions, .next ul { gap: 14px; }
+  .btn:hover, .theme-btn:hover, .loop-btn:hover, .next a:hover { color: var(--accent); box-shadow: 0 calc(-1 * var(--px)) 0 0 var(--accent), 0 var(--px) 0 0 var(--accent), calc(-1 * var(--px)) 0 0 0 var(--accent), var(--px) 0 0 0 var(--accent), inset 0 calc(-1 * var(--px)) 0 0 var(--line); }
+  .btn:active, .theme-btn:active, .loop-btn:active, .next a:active { transform: translateY(2px); }
+  .btn.primary, .btn.primary:hover { background: var(--accent); color: var(--on-accent); box-shadow: 0 calc(-1 * var(--px)) 0 0 var(--edge), 0 var(--px) 0 0 var(--edge), calc(-1 * var(--px)) 0 0 0 var(--edge), var(--px) 0 0 0 var(--edge), inset 0 -4px 0 0 var(--btn-shade); }
+  .btn.primary:hover { background: var(--accent-hover); }
+  .theme-btn[aria-pressed="true"] { background: var(--accent-soft); color: var(--accent); }
+  .top-end { gap: var(--s3); }
+
+  /* 구획 제목: 앞에 블록 한 칸 */
+  .sec { display: flex; align-items: center; gap: 12px; }
+  .sec::before { content: ""; flex: 0 0 auto; width: 12px; height: 12px; background: var(--accent); box-shadow: 4px 4px 0 0 var(--shade); }
+  .resume .sec { border-bottom: var(--px) solid var(--rule); }
+
+  /* 칩: 아이템 태그 */
+  .chip { border: 2px solid var(--line-strong); min-height: 26px; }
+  .chip-key { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+  .tags li { border: 2px solid var(--line); background: var(--well); }
+
+  /* 판정표: 결과 행은 대사창 */
+  .verdict, .facts { border-top: 2px dashed var(--line); }
+  .verdict div, .facts div, .kv div { border-bottom: 2px dashed var(--line); }
+  .kv div { border-top: 0; }
+  .verdict .is-result { border: var(--px) solid var(--accent); border-radius: 0; margin-top: 10px; padding-top: 12px; padding-bottom: 12px; }
+  .verdict .is-result dt::after { content: " ▸"; }
+  .facts dt, .kv dt { color: var(--accent); font-size: 12px; line-height: 2; }
+  .hero .facts { border-block: var(--px) solid var(--edge); border-top-style: solid; }
+  .hero .facts div { border: 0; }
+
+  /* 그림·영상: 화면 틀 */
+  .fig img, .loop-frame, .row > img, .row-blank { border-radius: 0; }
+  .fig img { border: var(--px) solid var(--edge); }
+  .fig.is-strip img { border: var(--px) solid var(--edge); }
+  .loop-frame { outline: var(--px) solid var(--edge); outline-offset: 0; }
+  .row > img, .row-blank { outline: var(--px) solid var(--edge); outline-offset: 0; }
+  .zoom-hint { border: 2px solid var(--edge); }
+  .hero .cover-media img { box-shadow: 8px 8px 0 0 var(--shade); }
+
+  .case-preview { border-top: var(--px) solid var(--accent); }
+  .row + .row { border-top: 2px dashed var(--line); }
+  .note { border-radius: 0; border-left: var(--px) solid var(--accent); }
+  pre { border: var(--px) solid var(--edge); border-radius: 0; }
+  .cmp thead th { border-bottom: var(--px) solid var(--edge); font-size: 12px; }
+  .cmp th, .cmp td { border-bottom: 2px dashed var(--line); }
+  .cmp tr.picked th { box-shadow: inset 4px 0 0 var(--accent); }
+  a { text-decoration-thickness: 2px; }
+  :focus-visible { outline: var(--px) solid var(--accent); border-radius: 0; }
+  @media (min-width: 1024px) {
+    .toc ol { border-left: var(--px) solid var(--line); }
+    .toc a { margin-left: calc(-1 * var(--px)); border-left: var(--px) solid transparent; }
+  }
+  .resume .hd { border-inline-start: 0; }
+}
+@media screen and (max-width: 359px) { .top nav a { padding: 0 4px; } .brand::before { display: none; } }
