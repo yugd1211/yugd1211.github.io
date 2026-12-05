@@ -7,25 +7,25 @@
 <li><a href="https://github.com/yugd1211/game-client-code-curation">코드 읽기 안내 저장소</a></li>
 <li><a href="mailto:yugd1211@gmail.com">yugd1211@gmail.com</a></li>
 </ul></header>
-<p>약 70만 MAU 라이브 게임 CatJump에서 주간 리그 랭킹전의 Unity 클라이언트와 서버(Firebase Functions⁠·⁠TypeScript)를 구현해 2026년 12월에 출시했습니다. 출시 후에는 직접 만든 운영 도구로 이용자 상태를 확인하고 고객 문의를 처리했습니다. 10인 실시간 PvP, 광고 SDK와 쿠팡 파트너스 보상 연동도 맡았습니다.</p>
+<p>약 70만 MAU 라이브 게임 CatJump에서 주간 리그 랭킹전의 Unity 클라이언트와 Firebase 서버를 개발⁠·⁠배포하고 운영했습니다. 고객 문의는 직접 만든 운영 도구에서 이용자의 소속 방과 순위, 정산 결과를 확인해 처리했습니다. 10인 실시간 PvP와 광고 SDK⁠·⁠쿠팡 파트너스 연동도 맡았습니다.</p>
 <p>근무 가능 지역: 서울⁠·⁠경기⁠·⁠부산 (수도권 이주 가능)</p>
 <h2 class="sec" id="경력">경력</h2>
 <section class="entry"><div class="entry-main"><h3 id="씨플레이-·-unity-클라이언트-개발-개발팀-사원">씨플레이 · Unity 클라이언트 개발 (개발팀 사원)</h3><p class="entry-meta"><span class="entry-date">2025.07 ~ <span class="current">재직 중</span> (1년 6개월)</span><span class="entry-description"></span></p>
 <p>라이브 모바일 게임 CatJump(<a href="https://play.google.com/store/apps/details?id=com.seeplay.catjump">Google Play</a>)에서 랭킹전, PvP, 기간 한정 이벤트, 보상⁠·⁠광고 연동을 맡았습니다.</p>
 <ul>
-<li class="pd"><strong>주간 리그 랭킹전</strong><span> 한 판의 기록을 제출해 주 단위로 순위를 겨루는 모드의 Unity 클라이언트와 서버(Firebase Functions⁠·⁠TypeScript, Firestore)를 구현해 배포했습니다. 서버는 같은 요청을 한 번만 처리하며 순위 집계와 주간 정산을 맡습니다.</span></li>
+<li class="pd"><strong>주간 리그 랭킹전</strong><span> 4주 시즌의 주간 정산을 구현했습니다. 매주 모든 방과 기존 챌린저의 기록으로 순위를 매겨 다음 주 챌린저 100명을 선발하고 주간 점수를 초기화합니다.</span></li>
 <li class="pd"><strong>10인 실시간 PvP</strong><span> 경기 흐름 설계부터 출시 후 수정까지 맡았습니다. 카운트다운 신호에 순번을 붙여 늦게 온 신호를 버리고, 나간 참가자의 자리는 봇이 이어 달리게 했습니다.</span></li>
-<li class="pd"><strong>광고 SDK 연동</strong><span> AdMob 요청이 실패하면 AppLovin MAX로 넘기도록 구현했습니다. 도입 뒤 수익과 리뷰가 나빠져 착수 8일 만에 이전 구조로 되돌렸습니다.</span></li>
-<li class="pd"><strong>쿠팡 파트너스</strong><span> Android⁠·⁠iOS WebView를 Unity에 연결해 상품을 누른 뒤 외부 앱이 열리면 보상을 한 번만 지급하고 즉시 저장했습니다. 구현 약 8주 뒤 운영 결정에 따라 제거했습니다.</span></li>
-<li class="pd"><strong>라이브 이벤트</strong><span> 기간 한정 이벤트 10종 이상을 개발하거나 수정했습니다. 이벤트마다 반복되던 대사⁠·⁠연출을 공용 시스템으로 만들어 다른 개발자도 쓸 수 있게 했습니다.</span></li>
-<li class="pd"><strong>초기화 순서 버그</strong><span> 끝난 이벤트를 빌드에서 빼자 메인 화면의 이벤트 아이콘이 사라졌습니다. 이벤트 목록을 끝까지 돈 경우에 아이콘을 다시 켜지 않던 부팅 코드를 찾아 고쳤습니다.</span></li>
-<li class="pd"><strong>AI 도구</strong><span> 랭킹전, 광고 요청 순서, 사격 미니게임은 AI 코딩 에이전트(Claude Code⁠·⁠Codex)로 구현했습니다. 랭킹전 서버의 제출⁠·⁠정산⁠·⁠지급 코드는 직접 읽었고 단위⁠·⁠에뮬레이터 테스트로 확인했습니다.</span></li>
+<li class="pd"><strong>광고 SDK 연동</strong><span> AdMob 광고를 받지 못하면 AppLovin MAX로 전환했습니다. AdMob 사전 로드가 다른 플러그인의 초기화를 기다리던 문제도 해결했습니다.</span></li>
+<li class="pd"><strong>쿠팡 파트너스</strong><span> Android⁠·⁠iOS WebView를 Unity에 연결해 상품을 누른 뒤 외부 앱이 열리면 보상을 한 번만 지급하고 즉시 저장했습니다.</span></li>
+<li class="pd"><strong>라이브 이벤트</strong><span> 1~2주 업데이트에 맞춰 사격⁠·⁠타이밍 미니게임을 비롯한 기간 한정 이벤트 10종 이상을 개발하거나 수정했습니다.</span></li>
+<li class="pd"><strong>콘텐츠 제작 도구</strong><span> 이모티콘 폴더 하나로 리소스 설정부터 데이터 등록, 게임 오브젝트 참조 연결까지 처리하는 Unity 에디터 도구를 만들었습니다.</span></li>
+<li class="pd"><strong>AI 도구</strong><span> 랭킹전⁠·⁠광고⁠·⁠사격 미니게임 개발에 Claude Code와 Codex를 활용했습니다. 랭킹전 서버는 단위 테스트와 에뮬레이터 테스트로 주간 정산을 검증한 뒤 배포했습니다.</span></li>
 </ul>
 </div></section><h2 class="sec" id="기술">기술</h2>
 <ul>
 <li class="pd"><strong>주 사용</strong><span> Unity 2022.3 · C# · UGUI · Photon PUN2 · AdMob · Firebase Remote Config⁠·⁠Crashlytics</span></li>
-<li class="pd"><strong>최근⁠·⁠단기 사용</strong><span> Firebase Functions(TypeScript) · Firestore(랭킹전 서버) · AppLovin MAX(되돌림)</span></li>
-<li class="pd"><strong>Firebase</strong><span> CatJump에서는 Remote Config로 광고 설정을 읽고 Crashlytics에 세이브 로드 실패 단계를 기록했습니다. Jumac에서는 Realtime Database로 로비와 아이템 저장을 구현했습니다.</span></li>
+<li class="pd"><strong>최근⁠·⁠단기 사용</strong><span> Firebase Functions(TypeScript) · Firestore(랭킹전 서버) · AppLovin MAX(광고 연동)</span></li>
+<li class="pd"><strong>Firebase</strong><span> CatJump에서는 Remote Config로 광고 설정을 읽고 세이브 로드 실패 단계와 이후 크래시를 Crashlytics에서 같은 세션으로 추적했습니다. Jumac에서는 Realtime Database로 로비와 아이템 저장을 구현했습니다.</span></li>
 <li class="pd"><strong>C · C++ · Git</strong><span> IRC 서버의 kqueue 이벤트 루프와 명령 분기, 콘솔 미로 게임의 1인칭 화면과 BFS 경로 검사를 구현했습니다. 팀 프로젝트에서는 팀원이 만든 기능과 씬을 병합했습니다.</span></li>
 </ul>
 <h2 class="sec" id="프로젝트">프로젝트</h2>
